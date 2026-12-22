@@ -1,0 +1,182 @@
+{
+    "machineList": [
+        {
+            "id": "MC-001",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-002",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-003",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-004",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-005",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-006",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-007",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-008",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-009",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-010",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-011",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-012",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-013",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-014",
+            "connection": "已連線",
+            "status": "RUN"
+        },
+        {
+            "id": "MC-015",
+            "connection": "已連線",
+            "status": "IDLE"
+        },
+        {
+            "id": "MC-016",
+            "connection": "已連線",
+            "status": "IDLE"
+        },
+        {
+            "id": "MC-017",
+            "connection": "已連線",
+            "status": "IDLE"
+        },
+        {
+            "id": "MC-018",
+            "connection": "已連線",
+            "status": "IDLE"
+        },
+        {
+            "id": "MC-019",
+            "connection": "已連線",
+            "status": "ALARM"
+        },
+        {
+            "id": "MC-020",
+            "connection": "已連線",
+            "status": "ALARM"
+        },
+        {
+            "id": "MC-021",
+            "connection": "已連線",
+            "status": "ALARM"
+        },
+        {
+            "id": "MC-022",
+            "connection": "已斷線",
+            "status": "-"
+        },
+        {
+            "id": "MC-023",
+            "connection": "已斷線",
+            "status": "-"
+        },
+        {
+            "id": "MC-024",
+            "connection": "已斷線",
+            "status": "-"
+        }
+    ],
+    "productionData": [
+        {
+            "time": "08:00",
+            "quantity": 520
+        },
+        {
+            "time": "09:00",
+            "quantity": 780
+        },
+        {
+            "time": "10:00",
+            "quantity": 950
+        },
+        {
+            "time": "11:00",
+            "quantity": 860
+        },
+        {
+            "time": "12:00",
+            "quantity": 320
+        },
+        {
+            "time": "13:00",
+            "quantity": 720
+        },
+        {
+            "time": "14:00",
+            "quantity": 1150
+        },
+        {
+            "time": "15:00",
+            "quantity": 1380
+        },
+        {
+            "time": "16:00",
+            "quantity": 1840
+        }
+    ],
+    "alarmEvents": [
+        {
+            "machine": "MC-003",
+            "time": "14:32",
+            "message": "溫度過高",
+            "level": "HIGH"
+        },
+        {
+            "machine": "MC-008",
+            "time": "14:18",
+            "message": "通訊中斷",
+            "level": "HIGH"
+        },
+        {
+            "machine": "MC-002",
+            "time": "13:56",
+            "message": "馬達運作異常",
+            "level": "MEDIUM"
+        }
+    ]
+}
