@@ -210,7 +210,10 @@ export default {
   data() {
     return {
       // API 網址
-      API_URL: '/api/chat',
+      //API_URL: '/api/chat',
+      API_URL: import.meta.env.DEV
+            ? '/api/chat'
+            : 'https://factory-system-mu.vercel.app/api/chat',
 
       // AI Agent 操作紀錄在 localStorage 使用的名稱
       LOG_STORAGE_KEY: 'factoryAgentLogs',
